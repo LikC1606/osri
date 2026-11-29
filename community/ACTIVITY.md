@@ -4,7 +4,7 @@ Counts cover the current registers. They do not include unregistered projects or
 
 | Recorded measure | Count |
 | --- | ---: |
-| Research projects | 2 |
+| Research projects | 3 |
 | Published outputs | 0 |
 | Distinct published works | 0 |
 | Accepted contribution tasks | 0 |

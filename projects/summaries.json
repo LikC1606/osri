@@ -127,5 +127,56 @@
       "on": "2026-11-17",
       "note": "The human lead admitted feasibility research; approval of the main evaluation remains withheld."
     }
+  },
+  {
+    "project_id": "OSRI-0003",
+    "short_title": "Health system diversification and COVID-19 resilience",
+    "question": "Among U.S. multi-hospital systems, was greater pre-pandemic portfolio diversification associated with smaller financial and operational shocks during COVID-19 or faster recovery?",
+    "summary": "Planning an observational study of how pre-pandemic portfolios relate to financial and operational resilience in U.S. multi-hospital systems.",
+    "status_detail": "The feasibility scope awaits review. The first proposed task checks whether the baseline hospital cohort links to public finance and capacity records.",
+    "methods": "The proposed cohort uses 2018 acute-care hospital membership. The study starts with geographic diversification and tests whether the available public data can measure other portfolio dimensions, operating margins, and hospital strain.",
+    "materials": [
+      {
+        "title": "Draft research plan",
+        "url": "https://github.com/Open-Source-Research-Initiative/health-system-portfolio-diversification-and-covid-19-resilience-in-us-multi-hospital-systems/blob/c390cabb1fb1b75aece6a81fa924248fa8f4f09a/protocol.md"
+      },
+      {
+        "title": "Data inventory",
+        "url": "https://github.com/Open-Source-Research-Initiative/health-system-portfolio-diversification-and-covid-19-resilience-in-us-multi-hospital-systems/blob/c390cabb1fb1b75aece6a81fa924248fa8f4f09a/data/README.md"
+      }
+    ],
+    "contribution": {
+      "title": "Review the proposed public-data linkage audit",
+      "summary": "Check the proposed cohort, source coverage measures, and how the audit will record ambiguous hospital identifiers.",
+      "url": "https://github.com/Open-Source-Research-Initiative/health-system-portfolio-diversification-and-covid-19-resilience-in-us-multi-hospital-systems/issues/1"
+    },
+    "outputs": [
+      "A proposed feasibility report with a coverage table, linkage exceptions, and a recommendation on usable measures."
+    ],
+    "verified_on": "2026-11-29",
+    "sources": [
+      {
+        "title": "Public study README",
+        "url": "https://github.com/Open-Source-Research-Initiative/health-system-portfolio-diversification-and-covid-19-resilience-in-us-multi-hospital-systems/blob/c390cabb1fb1b75aece6a81fa924248fa8f4f09a/README.md",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "title": "Draft research plan",
+        "url": "https://github.com/Open-Source-Research-Initiative/health-system-portfolio-diversification-and-covid-19-resilience-in-us-multi-hospital-systems/blob/c390cabb1fb1b75aece6a81fa924248fa8f4f09a/protocol.md",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "title": "Public-data linkage issue",
+        "url": "https://github.com/Open-Source-Research-Initiative/health-system-portfolio-diversification-and-covid-19-resilience-in-us-multi-hospital-systems/issues/1",
+        "checked_on": "2026-11-29"
+      }
+    ],
+    "stage": "planning",
+    "activity": "active",
+    "status_decision": {
+      "by": "Cole / @ajhcs",
+      "on": "2026-11-29",
+      "note": "Cole authorized the public repository and directory registration at the planning stage. The feasibility scope awaits review."
+    }
   }
 ]
