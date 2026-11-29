@@ -1,7 +1,7 @@
 {
   "language": "zh-Hans",
   "status": "draft",
-  "translator": "Google Translate and Helsinki-NLP OPUS-MT (CTranslate2); prepared and structurally checked by Codex; project updates drafted by Codex; methods note drafted by Codex; rerun links drafted by Codex",
+  "translator": "Google Translate and Helsinki-NLP OPUS-MT (CTranslate2); prepared and structurally checked by Codex; project updates drafted by Codex; methods note drafted by Codex; rerun links drafted by Codex; OSRI-0002 directory update drafted by Codex",
   "reviewer": "unassigned",
   "review_date": "",
   "translation_date": "2026-11-17",
@@ -11184,7 +11184,10 @@
     "The proposed cohort uses 2018 acute-care hospital membership. The study starts with geographic diversification and tests whether the available public data can measure other portfolio dimensions, operating margins, and hospital strain.": "拟议队列以 2018 年各系统所属的急性护理医院为基础。研究将先考察地理多元化，再检验现有公开数据能否衡量业务组合的其他维度、营业利润率及医院容量压力。",
     "first proposed task": "首项拟议任务",
     "will assess whether public records can link 2018 hospital-system membership to hospital finance and capacity data.": "将评估能否利用公开记录，将 2018 年医院的系统归属与医院财务和容量数据关联。",
-    "· checked 2026-11-29": "· 已于 2026-11-29 核查"
+    "· checked 2026-11-29": "· 已于 2026-11-29 核查",
+    "(OSRI-0002) studies whether public-data acquisition workflows obtain the intended release and preserve the information researchers need. Cole / @ajhcs leads the study. The public record contains the exploratory feasibility pilot. The main evaluation remains unapproved.": "（OSRI-0002）研究公共数据采集流程能否获取指定的数据版本，并保留研究所需的信息。该研究由 Cole / @ajhcs 负责。公开记录包括探索性可行性试验。正式评估尚未获批。",
+    "Pilot findings": "试点结果",
+    "Protocol": "研究方案"
   },
   "reference_base_commit": "30fe2233583f47a1a538c5c15c13bb407b807246",
   "source_commit": "b1fe9f837eee5b9e56e54330d139dd5c09824a39"

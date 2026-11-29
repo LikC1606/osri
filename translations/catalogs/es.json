@@ -1,7 +1,7 @@
 {
   "language": "es",
   "status": "draft",
-  "translator": "Google Translate and Helsinki-NLP OPUS-MT (CTranslate2); prepared and structurally checked by Codex; project updates drafted by Codex; methods note drafted by Codex; rerun links drafted by Codex",
+  "translator": "Google Translate and Helsinki-NLP OPUS-MT (CTranslate2); prepared and structurally checked by Codex; project updates drafted by Codex; methods note drafted by Codex; rerun links drafted by Codex; OSRI-0002 directory update drafted by Codex",
   "reviewer": "unassigned",
   "review_date": "",
   "translation_date": "2026-11-17",
@@ -11184,7 +11184,10 @@
     "The proposed cohort uses 2018 acute-care hospital membership. The study starts with geographic diversification and tests whether the available public data can measure other portfolio dimensions, operating margins, and hospital strain.": "La cohorte propuesta se basa en la pertenencia de los hospitales de cuidados agudos a sus sistemas en 2018. El estudio comienza con la diversificación geográfica y evalúa si los datos públicos disponibles permiten medir otras dimensiones de la cartera, los márgenes operativos y la presión sobre la capacidad hospitalaria.",
     "first proposed task": "primera tarea propuesta",
     "will assess whether public records can link 2018 hospital-system membership to hospital finance and capacity data.": "evaluará si los registros públicos permiten enlazar la pertenencia a los sistemas hospitalarios en 2018 con los datos financieros y de capacidad de los hospitales.",
-    "· checked 2026-11-29": "· comprobado el 2026-11-29"
+    "· checked 2026-11-29": "· comprobado el 2026-11-29",
+    "(OSRI-0002) studies whether public-data acquisition workflows obtain the intended release and preserve the information researchers need. Cole / @ajhcs leads the study. The public record contains the exploratory feasibility pilot. The main evaluation remains unapproved.": "(OSRI-0002) estudia si los flujos de adquisición de datos públicos obtienen la versión prevista y conservan la información necesaria para la investigación. Cole / @ajhcs dirige el estudio. El registro público incluye el piloto exploratorio de viabilidad. La evaluación principal sigue pendiente de aprobación.",
+    "Pilot findings": "Hallazgos del piloto",
+    "Protocol": "Protocolo"
   },
   "reference_base_commit": "30fe2233583f47a1a538c5c15c13bb407b807246",
   "source_commit": "b1fe9f837eee5b9e56e54330d139dd5c09824a39"

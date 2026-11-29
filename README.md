@@ -22,7 +22,7 @@ A browser is enough to begin. [Choose a contribution](CONTRIBUTING.md): sources,
 
 OSRI is the organization. Each study has its own repository, named after its paper or working title. The repository holds the research files, **Issues** holds tasks, and **Pull requests** holds proposed changes. The shared hub you are reading holds guides, area indexes, and the research directory.
 
-Browse **[Medical XR: from capabilities to sustainable use](https://github.com/Open-Source-Research-Initiative/medical-xr-from-capabilities-to-sustainable-use)**, led by Cole / @ajhcs. Its README explains the question and current state; its [Issues](https://github.com/Open-Source-Research-Initiative/medical-xr-from-capabilities-to-sustainable-use/issues) lists tasks.
+[Research directory](projects/README.md) · [Research](https://open-source-research-initiative.github.io/research/)
 
 ## Follow the research
 

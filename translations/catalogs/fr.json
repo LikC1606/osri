@@ -1,7 +1,7 @@
 {
   "language": "fr",
   "status": "draft",
-  "translator": "Google Translate and Helsinki-NLP OPUS-MT (CTranslate2); prepared and structurally checked by Codex; project updates drafted by Codex; methods note drafted by Codex; rerun links drafted by Codex",
+  "translator": "Google Translate and Helsinki-NLP OPUS-MT (CTranslate2); prepared and structurally checked by Codex; project updates drafted by Codex; methods note drafted by Codex; rerun links drafted by Codex; OSRI-0002 directory update drafted by Codex",
   "reviewer": "unassigned",
   "review_date": "",
   "translation_date": "2026-11-17",
@@ -11184,7 +11184,10 @@
     "The proposed cohort uses 2018 acute-care hospital membership. The study starts with geographic diversification and tests whether the available public data can measure other portfolio dimensions, operating margins, and hospital strain.": "La cohorte proposée repose sur le rattachement des hôpitaux de soins aigus à leurs systèmes en 2018. L’étude commence par la diversification géographique et vérifie si les données publiques disponibles permettent de mesurer d’autres dimensions du portefeuille, les marges d’exploitation et la tension sur les capacités hospitalières.",
     "first proposed task": "première tâche proposée",
     "will assess whether public records can link 2018 hospital-system membership to hospital finance and capacity data.": "évaluera si les données publiques permettent de relier le rattachement des hôpitaux à leurs systèmes en 2018 aux données financières et de capacité des hôpitaux.",
-    "· checked 2026-11-29": "· vérifié le 2026-11-29"
+    "· checked 2026-11-29": "· vérifié le 2026-11-29",
+    "(OSRI-0002) studies whether public-data acquisition workflows obtain the intended release and preserve the information researchers need. Cole / @ajhcs leads the study. The public record contains the exploratory feasibility pilot. The main evaluation remains unapproved.": "(OSRI-0002) étudie si les processus d’acquisition de données publiques récupèrent la version prévue et préservent les informations nécessaires à la recherche. Cole / @ajhcs dirige l’étude. Le dossier public comprend le projet pilote exploratoire de faisabilité. L’évaluation principale reste en attente d’approbation.",
+    "Pilot findings": "Résultats du projet pilote",
+    "Protocol": "Protocole"
   },
   "reference_base_commit": "30fe2233583f47a1a538c5c15c13bb407b807246",
   "source_commit": "b1fe9f837eee5b9e56e54330d139dd5c09824a39"
