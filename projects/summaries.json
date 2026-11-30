@@ -77,17 +77,17 @@
     "project_id": "OSRI-0002",
     "short_title": "Public health data acquisition",
     "question": "Can publicly inspectable workflows acquire intended U.S. health data and preserve selected source facts in their outputs?",
-    "summary": "Developing a feasibility study of public health-systems data acquisition and independent source checks.",
-    "status_detail": "Eight exploratory pilot attempts are documented. The first screening packet awaits final PI review. The main evaluation remains unapproved.",
+    "summary": "Evaluating whether public health-systems data workflows preserve source evidence, with a first paper on Pennsylvania project payments.",
+    "status_detail": "Bounded acquisition results are available for review. Pennsylvania protocol v0.5 is a draft and the cohort audit is closed.",
     "methods": "The feasibility study separates workflow execution, retrieval scope, agreement with source records, and fitness for a research question. It uses public U.S. data without patient-level records.",
     "materials": [
       {
-        "title": "Feasibility protocol",
-        "url": "https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/blob/54c3ee6d0f50eb06e0bda1782d57e68555f44d07/protocol.md"
+        "title": "November 30 research checkpoint",
+        "url": "https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/blob/main/research/checkpoints/2026-11-30/README.md"
       },
       {
-        "title": "Feasibility admission",
-        "url": "https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/blob/54c3ee6d0f50eb06e0bda1782d57e68555f44d07/governance/admission.md"
+        "title": "Pennsylvania protocol v0.5",
+        "url": "https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/blob/main/research/pa-rht/protocol-v0.5.md"
       },
       {
         "title": "Eight-case pilot findings",
@@ -95,24 +95,24 @@
       }
     ],
     "contribution": {
-      "title": "Choose a health-data screening task",
-      "summary": "Use the screening tracker to find a bounded source check and comment with the candidate IDs you can review.",
-      "url": "https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/issues/5"
+      "title": "Help verify Pennsylvania project payments",
+      "summary": "Start with one public payment record, a protocol review, or a timed manual comparison role.",
+      "url": "https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/blob/main/research/pa-rht/README.md#where-help-would-move-the-study-forward"
     },
     "outputs": [
-      "A proposed feasibility protocol and evidence map, subject to human review and source reuse terms."
+      "Bounded acquisition results and draft Pennsylvania protocol v0.5 for review."
     ],
-    "verified_on": "2026-11-17",
+    "verified_on": "2026-11-30",
     "sources": [
       {
-        "title": "Project README",
-        "url": "https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/blob/54c3ee6d0f50eb06e0bda1782d57e68555f44d07/README.md",
-        "checked_on": "2026-11-17"
+        "title": "November 30 research checkpoint",
+        "url": "https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/blob/main/research/checkpoints/2026-11-30/README.md",
+        "checked_on": "2026-11-30"
       },
       {
-        "title": "Eight-case pilot findings",
-        "url": "https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/blob/54c3ee6d0f50eb06e0bda1782d57e68555f44d07/research/pilot-findings/README.md",
-        "checked_on": "2026-11-17"
+        "title": "Pennsylvania protocol v0.5",
+        "url": "https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/blob/main/research/pa-rht/protocol-v0.5.md",
+        "checked_on": "2026-11-30"
       },
       {
         "title": "Contributor screening",
@@ -124,8 +124,8 @@
     "activity": "active",
     "status_decision": {
       "by": "Cole / @ajhcs",
-      "on": "2026-11-17",
-      "note": "The human lead admitted feasibility research; approval of the main evaluation remains withheld."
+      "on": "2026-11-30",
+      "note": "The lead accepted the bounded feasibility finding and selected the Pennsylvania project-payment study as the first paper."
     }
   },
   {
