@@ -1,7 +1,7 @@
 {
   "language": "ko",
   "status": "draft",
-  "translator": "Google Translate and Helsinki-NLP OPUS-MT (CTranslate2); prepared and structurally checked by Codex; project updates drafted by Codex; methods note drafted by Codex; rerun links drafted by Codex",
+  "translator": "Google Translate and Helsinki-NLP OPUS-MT (CTranslate2); prepared and structurally checked by Codex; project updates drafted by Codex; methods note drafted by Codex; rerun links drafted by Codex; OSRI-0002 directory update drafted by Codex",
   "reviewer": "unassigned",
   "review_date": "",
   "translation_date": "2026-11-17",
@@ -11184,7 +11184,10 @@
     "The proposed cohort uses 2018 acute-care hospital membership. The study starts with geographic diversification and tests whether the available public data can measure other portfolio dimensions, operating margins, and hospital strain.": "제안된 코호트는 2018년 급성기 병원 소속을 기준으로 구성합니다. 지리적 다각화부터 살펴보고, 공개 자료로 다른 포트폴리오 차원과 영업이익률, 병원 수용능력 부담을 측정할 수 있는지 확인합니다.",
     "first proposed task": "첫 번째 제안 과제",
     "will assess whether public records can link 2018 hospital-system membership to hospital finance and capacity data.": "는 공개 기록을 사용해 2018년 병원의 시스템 소속을 재무 및 수용능력 자료와 연계할 수 있는지 평가합니다.",
-    "· checked 2026-11-29": "· 2026-11-29 확인"
+    "· checked 2026-11-29": "· 2026-11-29 확인",
+    "(OSRI-0002) studies whether public-data acquisition workflows obtain the intended release and preserve the information researchers need. Cole / @ajhcs leads the study. The public record contains the exploratory feasibility pilot. The main evaluation remains unapproved.": "(OSRI-0002)는 공개 데이터 수집 작업 흐름이 의도한 데이터 버전을 확보하고 연구에 필요한 정보를 보존하는지 살펴봅니다. Cole / @ajhcs가 연구를 책임집니다. 공개 기록에는 탐색적 타당성 예비 연구가 포함되어 있습니다. 본 평가는 아직 승인되지 않았습니다.",
+    "Pilot findings": "예비 연구 결과",
+    "Protocol": "연구 계획서"
   },
   "reference_base_commit": "30fe2233583f47a1a538c5c15c13bb407b807246",
   "source_commit": "b1fe9f837eee5b9e56e54330d139dd5c09824a39"

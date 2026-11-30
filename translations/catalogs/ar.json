@@ -11182,9 +11182,12 @@
     "The proposed cohort uses 2018 acute-care hospital membership. The study starts with geographic diversification and tests whether the available public data can measure other portfolio dimensions, operating margins, and hospital strain.": "تستند المجموعة المقترحة إلى عضوية مستشفيات الرعاية الحادة في الأنظمة الصحية عام 2018. وتبدأ الدراسة بالتنويع الجغرافي، ثم تختبر ما إذا كانت البيانات العامة المتاحة تكفي لقياس الأبعاد الأخرى لمحفظة الأنشطة وهوامش التشغيل والضغط على الطاقة الاستيعابية للمستشفيات.",
     "first proposed task": "المهمة الأولى المقترحة",
     "will assess whether public records can link 2018 hospital-system membership to hospital finance and capacity data.": "إمكانية ربط عضوية المستشفيات في الأنظمة الصحية عام 2018 ببياناتها المالية وبيانات طاقتها الاستيعابية باستخدام السجلات العامة.",
-    "· checked 2026-11-29": "· فُحص في 2026-11-29"
+    "· checked 2026-11-29": "· فُحص في 2026-11-29",
+    "(OSRI-0002) studies whether public-data acquisition workflows obtain the intended release and preserve the information researchers need. Cole / @ajhcs leads the study. The public record contains the exploratory feasibility pilot. The main evaluation remains unapproved.": "تبحث دراسة (OSRI-0002) في قدرة إجراءات الحصول على البيانات العامة على جلب الإصدار المقصود والحفاظ على المعلومات التي يحتاج إليها الباحثون. يقود الدراسة Cole / @ajhcs. يتضمن السجل العام دراسة الجدوى الاستطلاعية. ولم يُعتمد التقييم الرئيسي بعد.",
+    "Pilot findings": "نتائج الدراسة الاستطلاعية",
+    "Protocol": "البروتوكول"
   },
-  "translator": "Google Translate and Helsinki-NLP OPUS-MT (CTranslate2); prepared and structurally checked by Codex; project updates drafted by Codex; methods note drafted by Codex; rerun links drafted by Codex",
+  "translator": "Google Translate and Helsinki-NLP OPUS-MT (CTranslate2); prepared and structurally checked by Codex; project updates drafted by Codex; methods note drafted by Codex; rerun links drafted by Codex; OSRI-0002 directory update drafted by Codex",
   "source_digest": "94ff0be0b69a28bae2ec220c633034844720427666cbb7dc4f0328dd97e09d65",
   "reference_base_commit": "30fe2233583f47a1a538c5c15c13bb407b807246",
   "source_commit": "b1fe9f837eee5b9e56e54330d139dd5c09824a39"
